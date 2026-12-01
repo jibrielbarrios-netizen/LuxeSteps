@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Flagship Store | LuxeSteps</title>
+  <meta name="description" content="Get in touch with LuxeSteps customer support, track GCash orders, or visit our flagship showroom.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Luxe<span>Steps</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shoes</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><button class="cart-btn" onclick="openCartModal()">Bag <span class="cart-badge">0</span></button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Contact Customer Care</h1>
+    <p class="section-sub">Need help with sizing, returns, or GCash order verification? Message us below.</p>
+
+    <div class="two-col">
+      <div class="form-box">
+        <form id="contact-form">
+          <div class="form-group"><label>Full Name</label><input type="text" id="inq-name" required></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="inq-email" required></div>
+          <div class="form-group">
+            <label>Topic</label>
+            <select id="inq-subject">
+              <option>Order & GCash Verification</option>
+              <option>Size Exchange / Return</option>
+              <option>Wholesale Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea id="inq-message" rows="4" required></textarea></div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="form-box" style="margin-bottom: 1.5rem;">
+          <h3>Flagship Showroom & Socials</h3>
+          <p style="margin: 0.5rem 0;">Bonifacio High Street, Taguig, Metro Manila</p>
+          <p style="margin-bottom: 1rem;">Hours: Mon–Sun, 10:00 AM – 9:00 PM</p>
+          <div style="display:flex; gap:1rem;">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="btn btn-primary">Facebook</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-primary">Instagram</a>
+          </div>
+        </div>
+        <iframe
+          title="LuxeSteps Showroom Map"
+          src="https://www.google.com/maps?q=Bonifacio+High+Street+Taguig&output=embed"
+          width="100%" height="260" style="border:0; border-radius:12px;" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>LuxeSteps</h4><p>Customer support available 7 days a week.</p></div>
+      <div><h4>Navigation</h4><a href="index.html">Home</a><a href="products.html">Shoes</a><a href="about.html">About Us</a></div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

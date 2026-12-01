@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Shoes | LuxeSteps Official Catalog</title>
+  <meta name="description" content="Browse LuxeSteps running, lifestyle, outdoor, and formal shoes. Filter by category, pick your US size, and pay via GCash QR.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Luxe<span>Steps</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Shoes</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button class="cart-btn" onclick="openCartModal()">Bag <span class="cart-badge">0</span></button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">All Footwear</h1>
+    <p class="section-sub">Filter by discipline and select your US size.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterCategory('All', this)">All Shoes</button>
+      <button class="filter-btn" onclick="filterCategory('Running', this)">Running</button>
+      <button class="filter-btn" onclick="filterCategory('Lifestyle', this)">Lifestyle</button>
+      <button class="filter-btn" onclick="filterCategory('Outdoor', this)">Outdoor</button>
+      <button class="filter-btn" onclick="filterCategory('Formal', this)">Formal</button>
+    </div>
+
+    <div id="product-grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>LuxeSteps</h4><p>Built for every mile and every milestone.</p></div>
+      <div><h4>Navigation</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

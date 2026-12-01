@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeSteps | Premium Footwear & Performance Shoes Online Store</title>
+  <meta name="description" content="Shop LuxeSteps for handcrafted leather sneakers, carbon-plated running shoes, and rugged trail footwear. Fast nationwide delivery with secure GCash QR payment.">
+  <meta name="keywords" content="LuxeSteps, buy shoes online Philippines, running shoes, leather sneakers, GCash shoe store">
+  <link rel="canonical" href="https://luxesteps.vercel.app/">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Structured Data for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ShoeStore",
+    "name": "LuxeSteps",
+    "description": "Premium performance running shoes, minimalist sneakers, and handcrafted boots.",
+    "paymentAccepted": "GCash",
+    "priceRange": "₱₱"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Luxe<span>Steps</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Shoes</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button class="cart-btn" onclick="openCartModal()">Bag <span class="cart-badge">0</span></button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Step Into Precision & Everyday Luxury</h1>
+    <p>Engineered running performance meets timeless full-grain leather craftsmanship. Pay seamlessly with GCash QR.</p>
+    <a href="products.html" class="btn btn-primary">Explore Collection</a>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Featured Footwear</h2>
+    <p class="section-sub">Our highest-rated silhouettes, synced live from inventory.</p>
+    <div id="featured-grid" class="grid"></div>
+
+    <hr style="margin: 4rem 0; border: none; border-top: 1px solid #e5e7eb;">
+
+    <h2 class="section-title">Verified Customer Reviews</h2>
+    <p class="section-sub">Real feedback from LuxeSteps runners and collectors.</p>
+    <div id="reviews-grid" class="grid" style="margin-bottom: 3rem;"></div>
+
+    <div class="form-box" style="max-width: 600px;">
+      <h3>Leave a Product Review</h3>
+      <form id="review-form" style="margin-top: 1rem;">
+        <div class="form-group"><label>Your Name</label><input type="text" id="rev-name" required></div>
+        <div class="form-group">
+          <label>Shoe Purchased</label>
+          <select id="rev-product">
+            <option>Aether Runner Pro</option>
+            <option>Velvet Court Classic</option>
+            <option>Apex Trail GTX</option>
+            <option>Sovereign Chelsea Boot</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <select id="rev-rating">
+            <option value="5">5 Stars - Exceptional</option>
+            <option value="4">4 Stars - Great</option>
+            <option value="3">3 Stars - Good</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Your Review</label><textarea id="rev-comment" rows="3" required></textarea></div>
+        <button type="submit" class="btn btn-primary">Submit Review</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>LuxeSteps</h4><p>Redefining modern footwear with sustainable materials and ergonomic engineering.</p></div>
+      <div><h4>Quick Links</h4><a href="products.html">Shop All Shoes</a><a href="about.html">Our Story</a><a href="contact.html">Support & Store Map</a></div>
+      <div><h4>Connect</h4><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@ const CONFIG = {
   GCASH_NUMBER: '09923670914',
   
   // Dynamic QR Code URL encoding your GCash Payment Details (or replace with your static GCash QR image path)
-  GCASH_QR_IMAGE: 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=GCash:09171234567|LuxeSteps',
+  GCASH_QR_IMAGE: 'gcash-qr.jpg',
   
   // Fallback catalog used only if Google Apps Script URL is not yet configured
   FALLBACK_PRODUCTS: [

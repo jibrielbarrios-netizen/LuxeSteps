@@ -1,10 +1,10 @@
 const CONFIG = {
   // Replace with your deployed Google Apps Script Web App URL
-  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbzTH0rdUV-ax3QYE_i42-T6uFALEOAHJUcb_ncgt-UdeXCPKwR_lmxRTR9w5nHU4PuG3w/exec',
   
   // GCash Merchant Details
-  GCASH_ACCOUNT_NAME: 'LUXESTEPS FOOTWEAR PH',
-  GCASH_NUMBER: '0917-123-4567',
+  GCASH_ACCOUNT_NAME: 'JIBRIEL BARRIOS',
+  GCASH_NUMBER: '09923670914',
   
   // Dynamic QR Code URL encoding your GCash Payment Details (or replace with your static GCash QR image path)
   GCASH_QR_IMAGE: 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=GCash:09171234567|LuxeSteps',
